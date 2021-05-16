@@ -1,4 +1,4 @@
-Downloads SNAP dataset(s).
+Download SNAP dataset(s).
 
 <br>
 
